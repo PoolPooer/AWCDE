@@ -8,17 +8,25 @@ The research foundation tests whether measurements from different inference benc
 
 The intended users are platform and performance engineers who need to understand what benchmark results justify concluding, what evidence supports the interpretation, and what needs further testing.
 
-**Status: POC planning.** This repository contains specifications, research planning and workflow tooling. The active POC has no implemented analysis engine or completed benchmark evidence. The earlier implementation in [PR #14](https://github.com/PoolPooer/AWCDE/pull/14) remains separate and is not incorporated here. Signatures, deployment recommendations and hardware-independent behaviour are not validated capabilities.
+**Status: upstream reuse checkpoint.** The immediate work is [#27](https://github.com/PoolPooer/AWCDE/issues/27): validate a small contribution to existing benchmark tooling before resuming the standalone experiment. An [offline converter preflight](docs/research/upstream-validation-checkpoint.md) is recorded; no analysis engine, completed two-tool benchmark or deployment recommendation is claimed. The earlier implementation in [PR #14](https://github.com/PoolPooer/AWCDE/pull/14) remains separate and is not incorporated here.
 
-Updated: 17 November 2026.
+Updated: 16 December 2026.
 
 ## Start here
 
-1. Read the [POC charter](docs/research/poc-charter.md).
-2. Review the [repository audit](docs/research/repository-audit.md) and [scope decision](docs/adr/0010-evidence-first-poc.md).
-3. Finalize the [experiment protocol](benchmarks/experiments/EXP-001-load-response/protocol.md), including the environment and two benchmark tools.
-4. Track delivery in [GitHub tracker #16](https://github.com/PoolPooer/AWCDE/issues/16) and the [task mapping](specs/002-evidence-poc/tasks.md).
-5. Review the planned [LLM advisory layer](docs/architecture/llm-advisory-layer.md) and [scope amendment](docs/adr/0011-evidence-grounded-advisory-layer.md).
+1. Start with the [upstream validation checkpoint](docs/research/upstream-validation-checkpoint.md) and [proposed priority decision](docs/adr/0012-upstream-validation-checkpoint.md).
+2. Track the immediate work in [#27](https://github.com/PoolPooer/AWCDE/issues/27), under [tracker #16](https://github.com/PoolPooer/AWCDE/issues/16).
+3. Keep the [POC charter](docs/research/poc-charter.md), [repository audit](docs/research/repository-audit.md) and [original scope decision](docs/adr/0010-evidence-first-poc.md) as context.
+4. Resume the [EXP-001 protocol](benchmarks/experiments/EXP-001-load-response/protocol.md) only after an explicit investment decision. Its acceptance criteria remain unfulfilled.
+5. The [LLM advisory layer](docs/architecture/llm-advisory-layer.md) remains deferred under [ADR-0011](docs/adr/0011-evidence-grounded-advisory-layer.md).
+
+## Immediate checkpoint
+
+Use two focused engineering days to establish a useful upstream contribution. The first target is inference-perf's existing comparison and configuration-conversion workflow. Its protective refusal of an unverified version is a compatibility boundary, not a bug. Verify demand before adding support for the historical vLLM 0.32.0 client; using the existing supported pin may be sufficient.
+
+The recorded preflight passed 143 existing converter tests and checked supported and unsupported version handling without loading a model or using a GPU. It did not execute either benchmark client against the comparison server. The checkpoint may end with a small upstream change, a reproducible finding, or a decision that no change is needed. It does not automatically authorize more standalone or advisory development.
+
+The original experiment and milestones below remain the research specification, not the current execution queue.
 
 ## The question
 

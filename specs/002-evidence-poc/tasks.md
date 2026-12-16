@@ -2,6 +2,8 @@
 
 GitHub issues are the live source of delivery status: [tracker #16](https://github.com/PoolPooer/AWCDE/issues/16). AWC references below are retained planning aliases, not Jira tickets. PR #15 established the documentation baseline; no benchmark or implementation completion is claimed here.
 
+**Current priority (16 December 2026): [#27 — upstream validation checkpoint](https://github.com/PoolPooer/AWCDE/issues/27).** Follow the [checkpoint plan](../../docs/research/upstream-validation-checkpoint.md) before the original dependency sequence below. #17–25 remain uncompleted and deferred during this checkpoint. Its result informs #19 and #24; it does not satisfy their original acceptance criteria automatically.
+
 | Planning alias | GitHub work |
 | --- | --- |
 | AWC-01–02 | Documentation baseline merged in PR #15 |
