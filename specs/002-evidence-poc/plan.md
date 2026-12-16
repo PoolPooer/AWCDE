@@ -1,6 +1,14 @@
 # POC delivery plan
 
-Status: Draft; no implementation started.
+Status: Original EXP-001 plan deferred during the upstream reuse checkpoint; no AWCDE engine implemented.
+
+## Current priority — 16 December 2026
+
+Complete [#27](https://github.com/PoolPooer/AWCDE/issues/27) using the [checkpoint plan and recorded preflight](../../docs/research/upstream-validation-checkpoint.md). [ADR-0012](../../docs/adr/0012-upstream-validation-checkpoint.md) proposes two focused engineering days to establish one useful upstream contribution. The existing converter tests and offline version guard were exercised; the two-client harness and real endpoint validation remain outstanding.
+
+The original sequence below resumes only after an explicit investment decision. Its acceptance criteria and the advisory gate are unchanged; none of those tasks are completed by this preflight.
+
+## Original EXP-001 sequence
 
 1. Use the reviewed documentation baseline merged in PR #15; track execution in GitHub #16.
 2. Select the environment and two tools against the protocol. Validate queue instrumentation and semantic mappings.
